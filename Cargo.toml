@@ -11,7 +11,7 @@ thiserror = "2.0.3"
 bit-set = "0.11.0"
 foldhash = "0.2.0"
 memchr = "2.8.2"
-mimalloc = "0.1.48"
+mimalloc = "3.0.0"
 aho-corasick = "1"
 
 [dev-dependencies]
